@@ -1,0 +1,18 @@
+# Dependency folders (Bohat bari files hoti hain)
+node_modules/
+
+# Environment variables (Passwords aur API keys - MOST IMPORTANT)
+.env
+
+# Logs (Debug karne ke liye temporary files)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build folders (Agar aap TypeScript ya React use kar rahe hain)
+dist/
+build/
+
+# OS related files
+.DS_Store
+Thumbs.db
